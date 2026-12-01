@@ -1,0 +1,5 @@
+{
+  "description": "Flutter cheat sheet for Flutter 3.50 and Dart 3.14: CLI commands, Dart syntax (null safety, records, patterns, dot shorthands), widgets, layout, theming, forms, state management (Provider, Riverpod, Bloc), go_router navigation, HTTP and JSON, testing and common errors.",
+  "topics": ["flutter", "flutter-cheatsheet", "dart", "dart-cheatsheet", "flutter-widgets", "mobile-development", "cross-platform", "state-management", "riverpod", "bloc", "go-router", "android", "ios", "cheatsheet"],
+  "pages": true
+}

@@ -1,0 +1,6 @@
+title: "Flutter Cheat Sheet: Dart, Widgets, Layout, State Management, Navigation and Networking"
+description: "Flutter cheat sheet for Flutter 3.50 and Dart 3.14: CLI commands, Dart syntax (null safety, records, patterns, dot shorthands), widgets, layout, theming, forms, state management (Provider, Riverpod, Bloc), go_router navigation, HTTP and JSON, testing and common errors."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
